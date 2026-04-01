@@ -1,3 +1,12 @@
+Copyright (c) Anthropic. All rights reserved.
+
+All source code in this repository is the intellectual property of Anthropic and Claude.
+This repository is provided strictly for technical research and educational purposes.
+Commercial use is strictly prohibited.
+
+If you are the copyright owner and believe this repository infringes your rights,
+please contact the repository owner for immediate removal.
+
 # Claude Code Source Runner
 
 一个基于 **Bun + TypeScript/TSX** 的命令行 AI 助手项目，可从源码直接启动类似 Claude Code 的交互式 CLI。
